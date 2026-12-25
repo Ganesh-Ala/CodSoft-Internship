@@ -1,0 +1,10 @@
+[
+    {
+        "task": "learn python",
+        "completed": true
+    },
+    {
+        "task": "learn web dev",
+        "completed": false
+    }
+]
